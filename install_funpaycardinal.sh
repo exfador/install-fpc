@@ -4,8 +4,8 @@ umask 077
 PATH='/usr/sbin:/usr/bin:/sbin:/bin'
 export PATH
 
-INSTALLER_URL='https://raw.githubusercontent.com/exfador/install-cxh-fp/refs/heads/main/install_cxh_fp.sh'
-INSTALLER_SHA256='47cec2277116f308bc2c364e5dac1e80aacaedc7cb29ee910661a252368d4e39'
+INSTALLER_URL='https://raw.githubusercontent.com/exfador/install-cxh-fp/6e436c5924caee53bd347cedfcaa8f5ccbf81190/install_cxh_fp.sh'
+INSTALLER_SHA256='fc021c3eca6d0bedbafe0ea9c53568214257b1463b9a08156befe0a8dd8ed6d8'
 WORK_DIRECTORY="$(mktemp -d)"
 trap 'rm -rf -- "$WORK_DIRECTORY"' EXIT
 trap 'exit 130' INT

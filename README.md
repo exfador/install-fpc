@@ -2,9 +2,9 @@
 
 # Установщик CXH FP переехал
 
-[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovka-na-ubuntu-f0d5.svg" alt="Установка на Ubuntu" align="middle">](https://github.com/exfador/install-cxh-fp#установить)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovka-na-ubuntu-f0d5.svg" alt="Установка на Ubuntu" align="absmiddle">](https://github.com/exfador/install-cxh-fp#установить)
 
-Старый адрес сохранён для совместимости. Если вы впервые ставите бота, откройте актуальную инструкцию. Для уже работающего сервера см. [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-razdel-obnovleniya-ac89.svg" alt="раздел обновления" align="middle">](https://github.com/exfador/install-cxh-fp#повторный-запуск-и-обновления).
+Старый адрес сохранён для совместимости. Если вы впервые ставите бота, откройте актуальную инструкцию. Для уже работающего сервера см. [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-razdel-obnovleniya-ac89.svg" alt="раздел обновления" align="absmiddle">](https://github.com/exfador/install-cxh-fp#повторный-запуск-и-обновления).
 
 ## Что будет с текущей установкой
 
@@ -25,6 +25,6 @@ Ubuntu 20.04/22.04/24.04 LTS, x86-64 и ARM64. Сначала выбираетс
 
 </details>
 
-[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-proekt-cxh-fp-f61f.svg" alt="Проект CXH FP" align="middle">](https://github.com/exfador/cxh-fp) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-instruktsiya-ustanovschika-3a03.svg" alt="Инструкция установщика" align="middle">](https://github.com/exfador/install-cxh-fp#readme)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-proekt-cxh-fp-f61f.svg" alt="Проект CXH FP" align="absmiddle">](https://github.com/exfador/cxh-fp) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-instruktsiya-ustanovschika-3a03.svg" alt="Инструкция установщика" align="absmiddle">](https://github.com/exfador/install-cxh-fp#readme)
 
-[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-kanal-proekta-56a5.svg" alt="Канал проекта" align="middle">](https://t.me/funpay_coxerhub) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-osnovnoy-kanal-4894.svg" alt="Основной канал" align="middle">](https://t.me/coxerhub)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-kanal-proekta-56a5.svg" alt="Канал проекта" align="absmiddle">](https://t.me/funpay_coxerhub) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-osnovnoy-kanal-4894.svg" alt="Основной канал" align="absmiddle">](https://t.me/coxerhub)

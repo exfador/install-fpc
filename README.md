@@ -2,9 +2,9 @@
 
 # Установщик CXH FP переехал
 
-**[Перейти к установке на Ubuntu](https://github.com/exfador/install-cxh-fp#установить)**
+**[<kbd>Перейти к установке на Ubuntu</kbd>](https://github.com/exfador/install-cxh-fp#установить)**
 
-Старый адрес сохранён для совместимости. Если вы впервые ставите бота, откройте актуальную инструкцию. Для уже работающего сервера см. [повторный запуск и обновления](https://github.com/exfador/install-cxh-fp#повторный-запуск-и-обновления).
+Старый адрес сохранён для совместимости. Если вы впервые ставите бота, откройте актуальную инструкцию. Для уже работающего сервера см. [<kbd>повторный запуск и обновления</kbd>](https://github.com/exfador/install-cxh-fp#повторный-запуск-и-обновления).
 
 ## Что будет с текущей установкой
 
@@ -25,6 +25,6 @@ Ubuntu 20.04/22.04/24.04 LTS, x86-64 и ARM64. Сначала выбираетс
 
 </details>
 
-[Проект CXH FP](https://github.com/exfador/cxh-fp) · [Инструкция установщика](https://github.com/exfador/install-cxh-fp#readme)
+[<kbd>Проект CXH FP</kbd>](https://github.com/exfador/cxh-fp) · [<kbd>Инструкция установщика</kbd>](https://github.com/exfador/install-cxh-fp#readme)
 
-[Канал проекта](https://t.me/funpay_coxerhub) · [Основной канал](https://t.me/coxerhub)
+[<kbd>Канал проекта</kbd>](https://t.me/funpay_coxerhub) · [<kbd>Основной канал</kbd>](https://t.me/coxerhub)

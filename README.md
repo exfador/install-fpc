@@ -1,5 +1,3 @@
-![CXH FP · Ubuntu](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-install-fpc.png)
-
 # Установщик CXH FP переехал
 
 [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovka-na-ubuntu-f0d5.svg" alt="Установка на Ubuntu" align="absmiddle">](https://github.com/exfador/install-cxh-fp#установить)
